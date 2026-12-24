@@ -122,12 +122,13 @@ function App() {
   )
 }
 
-function auth() {
+function Auth() {
   return(
     <>
       <Login />
+      
     </>
   )
 }
 
-export default App
+export default Auth

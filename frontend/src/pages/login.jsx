@@ -1,18 +1,34 @@
 import { useState } from 'react'
 import Register from './register.jsx'
 
+
 export default function Login() {
+    
+    const [Regist,setRegist] = useState(false)
+    
+    if (Regist){
+        return <Register />;
+    }  
+    
     return(
     <>
-    <div className="container">
+    <div className="counter">
         <div className="Login">
-            <header>Login to TEMPLATE</header>
+            <h1>Login to TEMPLATE</h1>
             <label className="label">Email</label>
             <input type="text" />
             <label className="label">Password</label>
-            <button type="submit"></button>
+            <input type="password" />
+            <button type="submit">Login</button>
+            <label>New to TEMPLATE,</label>
+            <a 
+                href="#register" 
+                onClick={(e) => {
+                    e.preventDefault();
+                    setRegist(true);
+                    }}>
+                register here</a>
         </div>
-        <label>New to TEMPLATE</label>
     </div>
     </>
     );

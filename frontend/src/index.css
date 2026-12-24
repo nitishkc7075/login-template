@@ -109,3 +109,9 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+label {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  text-align: left;
+}

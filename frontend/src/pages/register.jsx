@@ -4,7 +4,7 @@ import { useState } from 'react'
 export default function  Register() {
     return(
         <>
-            <div className="register">
+            <div className="counter">
                 <header>Welcome to TEMPLATE. Register here</header>
                 <label className="label">First name</label>
                 <input className="input" placeholder="e.g. John" />
