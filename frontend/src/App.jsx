@@ -4,9 +4,12 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
 
+import Login from './pages/login.jsx'
+import Register from './pages/register.jsx'
+
 function App() {
   const [count, setCount] = useState(0)
-
+  
   return (
     <>
       <section id="center">
@@ -115,6 +118,14 @@ function App() {
 
       <div className="ticks"></div>
       <section id="spacer"></section>
+    </>
+  )
+}
+
+function auth() {
+  return(
+    <>
+      <Login />
     </>
   )
 }
